@@ -1,0 +1,150 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Racing Sans One", sans-serif;
+    font-style: normal;
+}
+
+body {
+    background-color: #000000;
+    color: #FFFFFF;
+}
+hr{
+    width: 100%;
+    border-color: #4DB5D9;
+}
+h1,
+h2 {
+    color: #4DB5D9;
+    font-size: 2.5rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+header {
+    display: grid;
+    justify-items: center; 
+    align-items: center;
+    text-align: center;
+    width: 100%;
+}
+
+.banner {
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+}
+
+.banner-content {
+    background: linear-gradient(rgba(4, 30, 48, 0.3), rgba(1, 25, 32, 0.9)), url(imagens/banner.png);
+    background-position: center;
+    padding: 50px;
+    width: 100%;
+}
+
+.logo img {
+    margin-top: 20px;
+    width: 200px;
+    margin-bottom: 20px;
+}
+
+
+.banner-content p {
+    font-size: 1.1rem;
+    color: #E5E5E5;
+    margin-bottom: 30px;
+}
+
+.banner-content button {
+    margin-top: 30px;
+    font-size: large;
+    background: transparent;
+    color: #4DB5D9;
+    border: 1px solid #4DB5D9;
+    padding: 15px 60px;
+    text-transform: uppercase;
+    font-weight: bold;
+    transition: 0.3s;
+    text-align: center;  
+}
+
+.banner-content button:hover {
+    background: #4DB5D9;
+    color: #000;
+}
+
+main {
+    padding-bottom: 100px;
+    margin-top: 30px;
+}
+
+p {
+    margin: auto;
+    padding: 25px;
+    text-align: center;
+}
+
+#course-content {
+    text-align: center;
+    padding-top: 50px;
+}
+
+#course-content h2 {
+    color: #4DB5D9;
+    text-transform: uppercase;
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+#course-content p {
+    max-width: 800px;
+    margin: 0 auto 50px;
+    font-size: 0.9rem;
+    color: #AAAAAA;
+}
+
+.module {
+    background: #111111;
+    border: 1px solid #333333;
+    padding: 25px 50px;
+    border-radius: 50px;
+    text-align: center;
+    font-size: 15px;
+    color: #FFFFFF;
+    transition: border-color 0.3s;
+    margin-top: 30px;
+    display: grid;
+    align-items: center;
+}
+
+.module span {
+    color: #4DB5D9;
+    font-weight: bold;
+}
+
+.module:hover {
+    border-color: #4DB5D9;
+}
+
+#transform-world {
+    background-color: #000;
+    color: #4DB5D9;
+    text-align: center;
+    padding: 60px 0;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+img{
+    text-align: center;
+}
+
+footer {
+    background: linear-gradient(#001e27, #111111);
+    padding: 30px;
+}
